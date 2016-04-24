@@ -1,4 +1,3 @@
-mqsender-tool
 # JMS Sender Tool
 
 Quite simple tool for sending messages via Apache ActiveMQ broker or WebSphere MQ:
